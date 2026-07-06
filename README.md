@@ -97,7 +97,7 @@ The patterns in this kit were extracted from a production automation suite opera
 - **~4 s per record** in bulk operations that took a human operator over a minute each;
 - SSO + 2FA login done **once by a human**, then days of unattended runs attached to the same session.
 
-Full case study at [iterlabs.com.br](https://iterlabs.com.br).
+Full case study at [portfolio.iterlabs.com.br](https://portfolio.iterlabs.com.br).
 
 ### Testing
 
@@ -143,7 +143,7 @@ async with attach() as ab:
 
 ### Resultados em produção
 
-Padrões extraídos de uma suíte de automação em produção sobre um ERP da construção civil: **295/300 registros** num único lote não assistido, **~4 s por registro** em operações em massa, login SSO+2FA feito uma única vez por um humano. Case completo em [iterlabs.com.br](https://iterlabs.com.br).
+Padrões extraídos de uma suíte de automação em produção sobre um ERP da construção civil: **295/300 registros** num único lote não assistido, **~4 s por registro** em operações em massa, login SSO+2FA feito uma única vez por um humano. Case completo em [portfolio.iterlabs.com.br](https://portfolio.iterlabs.com.br).
 
 ---
 
