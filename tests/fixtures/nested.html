@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Nested frames fixture</title></head>
+<body>
+  <h1>Outer page</h1>
+  <p>Operation completed successfully.</p>
+  <!-- Ghost duplicate: same selector as the visible one inside the inner
+       frame, but hidden here. Exercises require_visible=True. -->
+  <button id="dup" style="display:none">hidden duplicate</button>
+  <iframe id="mid-frame" src="frame_mid.html" width="600" height="400"></iframe>
+</body>
+</html>

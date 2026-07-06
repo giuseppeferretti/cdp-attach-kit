@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blocked button fixture</title>
+  <style>
+    #overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.01);
+      z-index: 10;
+    }
+    #target { position: relative; z-index: 1; }
+  </style>
+</head>
+<body>
+  <!-- A transparent overlay intercepts pointer events, so a normal
+       (actionability-checked) click fails; a force click dispatches without
+       raising, and only the JS strategy reaches the button's handler. -->
+  <button id="target"
+          onclick="document.getElementById('status').textContent = 'clicked'">
+    Click me
+  </button>
+  <div id="status"></div>
+  <div id="overlay"></div>
+</body>
+</html>

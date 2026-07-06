@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head><title>Autocomplete fixture</title></head>
+<body>
+  <label for="ac">Code</label>
+  <input id="ac" type="text" autocomplete="off">
+  <div id="suggestion"></div>
+  <div id="committed"></div>
+  <input id="next" type="text">
+  <select id="sel">
+    <option value="a">Option A</option>
+    <option value="b">Option B</option>
+  </select>
+  <script>
+    // Simulates a legacy AJAX autocomplete: typing schedules a delayed
+    // suggestion lookup; leaving the field (Tab) commits the bound value.
+    const field = document.getElementById('ac');
+    let bound = '';
+    field.addEventListener('input', () => {
+      const value = field.value;
+      setTimeout(() => {
+        bound = value ? value.toUpperCase() : '';
+        document.getElementById('suggestion').textContent = bound;
+      }, 150);
+    });
+    field.addEventListener('blur', () => {
+      document.getElementById('committed').textContent = bound;
+    });
+  </script>
+</body>
+</html>

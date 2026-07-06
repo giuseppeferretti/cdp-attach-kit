@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdp-attach-kit"
+version = "0.1.0"
+description = "Attach Playwright to the user's already-logged-in browser via CDP and automate legacy web apps that have no API: resilient multi-strategy clicks, cross-iframe traversal, retry policies, AJAX-aware waits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Giuseppe Ferretti", email = "giuseppe@iterlabs.com.br" },
+]
+keywords = [
+  "playwright",
+  "cdp",
+  "chrome-devtools-protocol",
+  "browser-automation",
+  "rpa",
+  "web-automation",
+  "iframe",
+  "legacy-apps",
+  "scraping",
+  "sso",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Internet :: WWW/HTTP :: Browsers",
+  "Framework :: AsyncIO",
+  "Typing :: Typed",
+]
+dependencies = [
+  "playwright>=1.40",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/giuseppeferretti/cdp-attach-kit"
+Repository = "https://github.com/giuseppeferretti/cdp-attach-kit"
+Issues = "https://github.com/giuseppeferretti/cdp-attach-kit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cdp_attach_kit = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Late content fixture</title></head>
+<body>
+  <h1>Late content</h1>
+  <div id="container"></div>
+  <script>
+    // Content added by a timer shortly after load, the way legacy apps
+    // render after an AJAX burst.
+    setTimeout(() => {
+      const el = document.createElement('div');
+      el.id = 'late-node';
+      el.textContent = 'ready';
+      document.getElementById('container').appendChild(el);
+    }, 200);
+  </script>
+</body>
+</html>

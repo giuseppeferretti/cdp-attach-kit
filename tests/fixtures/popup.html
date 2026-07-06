@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Popup fixture</title>
+  <style>
+    #popup {
+      position: fixed;
+      top: 30%;
+      left: 30%;
+      padding: 2em;
+      background: #fff;
+      border: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Page with popup</h1>
+  <div id="popup">
+    <p>Something happened.</p>
+    <button id="popup-ok"
+            onclick="document.getElementById('popup').style.display = 'none'">
+      OK
+    </button>
+  </div>
+</body>
+</html>
